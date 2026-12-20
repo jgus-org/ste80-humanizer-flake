@@ -1,5 +1,5 @@
 {
-  description = "STE80 Humanizer agent skill (Dodaios/ste80-humanizer), pinned to default-branch HEAD.";
+  description = "STE80 Humanizer agent skill (Dodaios/ste80-humanizer), pinned to the revision in `pin.nix`.";
 
   inputs = {
     flake-lib = {
